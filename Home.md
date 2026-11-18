@@ -13,7 +13,7 @@
 | [Troubleshooting](Troubleshooting) | Common errors and fixes |
 | [FAQ](FAQ) | Frequently asked questions |
 
-## 🤔 What is SagarGit?
+## What is SagarGit?
 
 SagarGit is a **learning project** — not a replacement for Git. It exists to show how Git actually works under the hood:
 
@@ -22,7 +22,7 @@ SagarGit is a **learning project** — not a replacement for Git. It exists to s
 - Staging area lives in a JSON file
 - Commits form a linked list via `parent` pointers
 
-## 🚀 Quick Example
+## Quick Example
 
 ```bash
 sagargit config "Your Name" "you@example.com"
@@ -30,3 +30,13 @@ sagargit init
 sagargit add .
 sagargit commit -m "First commit"
 sagargit log --oneline
+```
+
+## Links
+
+- [Source code](https://github.com/mdshafiulalamsagar/custom-VCS)
+- [Report an issue](https://github.com/mdshafiulalamsagar/custom-VCS/issues)
+
+---
+
+**Author:** [MD Shafiul Alam Sagar](https://github.com/mdshafiulalamsagar)
